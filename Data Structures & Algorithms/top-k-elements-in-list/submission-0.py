@@ -1,5 +1,17 @@
 class Solution:
     def topKFrequent(self, nums: List[int], k: int) -> List[int]:
+        """ Given an integer array nums and an integer k, return the k most frequent elements within the array.
+
+            The input may be unsorted. The answer is guaranteed to be unique.
+            
+            You may return the output in any order.
+            
+            Example 1:
+            
+            Input: nums = [1,2,2,3,3,3], k = 2
+            
+            Output: [2,3]
+        """
         seen = {} # num to number of appearance
         for num in nums: 
             if num not in seen:
